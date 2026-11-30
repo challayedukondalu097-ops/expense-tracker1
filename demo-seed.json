@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "type": "income",
+    "description": "Monthly allowance",
+    "category": "Allowance",
+    "amount": 12000,
+    "date": "2026-11-01"
+  },
+  {
+    "id": 2,
+    "type": "income",
+    "description": "Freelance poster design",
+    "category": "Freelancing",
+    "amount": 3500,
+    "date": "2026-11-08"
+  },
+  {
+    "id": 3,
+    "type": "income",
+    "description": "Scholarship support",
+    "category": "Scholarship",
+    "amount": 2500,
+    "date": "2026-11-12"
+  },
+  {
+    "id": 4,
+    "type": "expense",
+    "description": "Hostel mess fee",
+    "category": "Food",
+    "amount": 3200,
+    "date": "2026-11-02"
+  },
+  {
+    "id": 5,
+    "type": "expense",
+    "description": "Bus pass",
+    "category": "Transport",
+    "amount": 650,
+    "date": "2026-11-03"
+  },
+  {
+    "id": 6,
+    "type": "expense",
+    "description": "Python course",
+    "category": "Education",
+    "amount": 999,
+    "date": "2026-11-05"
+  },
+  {
+    "id": 7,
+    "type": "expense",
+    "description": "Notebook and stationery",
+    "category": "Education",
+    "amount": 420,
+    "date": "2026-11-07"
+  },
+  {
+    "id": 8,
+    "type": "expense",
+    "description": "Movie with friends",
+    "category": "Entertainment",
+    "amount": 380,
+    "date": "2026-11-10"
+  },
+  {
+    "id": 9,
+    "type": "expense",
+    "description": "Mobile recharge",
+    "category": "Bills",
+    "amount": 299,
+    "date": "2026-11-13"
+  },
+  {
+    "id": 10,
+    "type": "expense",
+    "description": "Groceries and snacks",
+    "category": "Food",
+    "amount": 780,
+    "date": "2026-11-15"
+  },
+  {
+    "id": 11,
+    "type": "expense",
+    "description": "Auto fare",
+    "category": "Transport",
+    "amount": 240,
+    "date": "2026-11-18"
+  },
+  {
+    "id": 12,
+    "type": "expense",
+    "description": "Sports shoes",
+    "category": "Shopping",
+    "amount": 1450,
+    "date": "2026-11-20"
+  },
+  {
+    "id": 13,
+    "type": "expense",
+    "description": "Coffee and snacks",
+    "category": "Food",
+    "amount": 210,
+    "date": "2026-11-22"
+  },
+  {
+    "id": 14,
+    "type": "income",
+    "description": "Tutoring payment",
+    "category": "Other",
+    "amount": 1200,
+    "date": "2026-11-24"
+  },
+  {
+    "id": 15,
+    "type": "expense",
+    "description": "Printing assignment",
+    "category": "Education",
+    "amount": 180,
+    "date": "2026-11-25"
+  }
+]
